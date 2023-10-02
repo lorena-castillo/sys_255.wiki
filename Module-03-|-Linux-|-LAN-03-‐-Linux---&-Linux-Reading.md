@@ -104,6 +104,9 @@ DNS Name : fw01-Lorena.lorena.local
 
 ![image](https://github.com/lorena-castillo/sys_255/assets/90153977/9fb70958-1fcd-490b-8a0f-f59f2d6235c1)
 
+
+### Deliverable 5.  This is a two part question:
+
 1. What security implications does this file represent?  List at least one pro and one con.  
 “.bash_history” - stores a record of the commands users have run in the Bash shell. A tool for remembering and reusing commands, but you need to be cautious about what it stores and how it's managed, especially for security and privacy reasons, Theres benefits are that it helps users remember and reuse commands, which saves time and prevents mistakes.However the bad about it is that it can only store a certain number of commands, so older ones can be deleted.
 What command is used to clear bash history?
